@@ -1,0 +1,46 @@
+/* ============================================================================
+ * panelTrigger — Example Custom CSS Theme: Snowblind Blueprint (High Contrast)
+ * ============================================================================
+ * Designed specifically for transparent Snowblind LCD side panels with a bright
+ * or white Wallpaper Engine background: ultra-transparent fill + crisp thick
+ * black borders so widgets float cleanly over your PC internals.
+ */
+
+:root {
+  --bg: rgba(255, 255, 255, 0.20);
+  --border-color: rgba(0, 0, 0, 0.92);
+  --border-width: 2.5px;
+  --border-radius: 6px;
+  --padding: 10px 12px;
+  --accent: #000000;
+  --accent-fg: #FFFFFF;
+  --text: #000000;
+  --text-muted: rgba(0, 0, 0, 0.72);
+  --pill-bg: rgba(255, 255, 255, 0.55);
+  --track-bg: rgba(0, 0, 0, 0.28);
+  --hover-bg: rgba(0, 0, 0, 0.14);
+  --active-bg: rgba(0, 0, 0, 0.22);
+}
+
+/* Sharp architectural frame with thicker left accent bar */
+.panel-card {
+  border-width: 2px 2px 2px 5px;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.clock-time {
+  font-family: "Consolas";
+  font-weight: 700;
+  color: #000000;
+}
+
+.viz-bar {
+  background-color: #000000;
+  border-radius: 2px;
+}
+
+.flyout {
+  background-color: rgba(255, 255, 255, 0.86);
+  border: 2.5px solid #000000;
+}

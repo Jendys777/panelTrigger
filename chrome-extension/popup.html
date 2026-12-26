@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <title>panelTrigger Bridge</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      width: 270px;
+      margin: 0;
+      padding: 14px;
+      background: #141416;
+      color: #ececf0;
+    }
+    .hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand img {
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+    }
+    h1 {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 0;
+    }
+    .sub {
+      font-size: 10.5px;
+      color: #8e8e98;
+    }
+    .card {
+      background: #1d1d21;
+      border: 1px solid #2d2d33;
+      border-radius: 7px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+    .row:last-child { margin-bottom: 0; }
+    .badge {
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 11px;
+    }
+    .ok { background: rgba(64, 192, 114, 0.18); color: #56d488; }
+    .err { background: rgba(220, 82, 82, 0.18); color: #eb7171; }
+    .warn { background: rgba(224, 162, 54, 0.18); color: #e8b354; }
+    .port-row {
+      display: flex;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    input {
+      flex: 1;
+      padding: 5px 8px;
+      border: 1px solid #36363e;
+      border-radius: 5px;
+      background: #26262b;
+      color: #ececf0;
+      font-size: 12px;
+    }
+    button {
+      padding: 6px 10px;
+      border: 1px solid #ececf0;
+      border-radius: 5px;
+      background: #ececf0;
+      color: #141416;
+      cursor: pointer;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+    button.secondary {
+      background: #26262b;
+      border-color: #36363e;
+      color: #ececf0;
+      width: 100%;
+      margin-top: 6px;
+    }
+    button:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div class="hdr">
+    <div class="brand">
+      <img src="assets/logo48.png" alt="panelTrigger" />
+      <h1>panelTrigger</h1>
+    </div>
+    <span class="sub">by bojler</span>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <span>panelTrigger.exe</span>
+      <span id="appStatus" class="badge err">Nepřipojeno</span>
+    </div>
+    <div class="row">
+      <span>YouTube Music</span>
+      <span id="tabStatus" class="badge warn">Neotevřeno</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="sub">WebSocket port</div>
+    <div class="port-row">
+      <input id="portInput" type="number" min="1024" max="65535" value="28910" />
+      <button id="savePortBtn">Uložit</button>
+    </div>
+  </div>
+
+  <button id="openYtmBtn" class="secondary">Otevřít YouTube Music</button>
+  <button id="reconnectBtn" class="secondary">Znovu připojit</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

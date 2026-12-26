@@ -1,0 +1,11 @@
+# Build artifacts & release archives
+panelTrigger.exe
+SnowblindMusic.exe
+panelTrigger-*.zip
+*.pdb
+*.tmp
+*.log
+*.user
+.vs/
+bin/
+obj/

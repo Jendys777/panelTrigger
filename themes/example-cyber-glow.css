@@ -1,0 +1,55 @@
+/* ============================================================================
+ * panelTrigger — Example Custom CSS Theme: Cyber Glow
+ * ============================================================================
+ * Drop any .css file into the `themes/` folder next to panelTrigger.exe,
+ * enable "Custom CSS" in Settings -> Appearance, and select this file.
+ * Editing and saving this file updates your Snowblind panel live!
+ */
+
+:root {
+  --bg: linear-gradient(145deg, rgba(10, 14, 24, 0.96), rgba(20, 12, 32, 0.96));
+  --border-color: rgba(0, 229, 255, 0.85);
+  --border-width: 1.5px;
+  --border-radius: 14px;
+  --padding: 12px 14px;
+  --accent: #00E5FF;
+  --accent-fg: #07111A;
+  --text: #EEF9FF;
+  --text-muted: rgba(185, 225, 240, 0.85);
+  --pill-bg: rgba(0, 229, 255, 0.14);
+  --track-bg: rgba(0, 229, 255, 0.24);
+  --hover-bg: rgba(0, 229, 255, 0.20);
+  --active-bg: rgba(0, 229, 255, 0.30);
+  --font-family: "Segoe UI";
+}
+
+/* All widget cards */
+.panel-card {
+  border-radius: 14px;
+  box-shadow: 0 0 16px rgba(0, 229, 255, 0.38);
+}
+
+/* Highlight the music card with a subtle magenta top/left accent */
+.widget-music {
+  border-color: rgba(255, 58, 160, 0.85);
+  box-shadow: 0 0 18px rgba(255, 58, 160, 0.32);
+}
+
+/* Crisp monospace digital clock */
+.clock-time {
+  font-family: "Consolas";
+  font-weight: 700;
+  color: #00E5FF;
+}
+
+/* Gradient audio visualizer bars */
+.viz-bar {
+  background: linear-gradient(180deg, #FF3AA0, #00E5FF);
+  border-radius: 3px;
+}
+
+/* Active Home Assistant tiles */
+.ha-tile.active {
+  border: 1.5px solid #00E5FF;
+  background-color: rgba(0, 229, 255, 0.24);
+}
